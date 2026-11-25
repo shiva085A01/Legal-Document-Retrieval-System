@@ -1,0 +1,43 @@
+# --- Python ---
+backend/venv/
+backend/venv*/
+venv*/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Large archives & Root Presentations ---
+*.zip
+/*.pptx
+/*.pdf
+
+# --- Environment / secrets ---
+.env
+backend/.env
+
+# --- Logs ---
+*.log
+backend/logs/
+
+# --- Runtime data (DB + vector store) ---
+backend/storage/
+
+# --- Uploaded / ingested documents ---
+backend/uploads/
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# --- IDE ---
+.vscode/
+.idea/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
